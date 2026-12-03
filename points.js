@@ -44,7 +44,7 @@
       <div class="stat">
         <div class="label">Available points</div>
         <div class="num" id="nghPointsBalance">0</div>
-        <div class="smalltext">Non-cash community points. No monetary or withdrawal value.</div>
+        <div class="smalltext">cash community points. Fully monetary or withdrawal value.</div>
       </div>
 
       <div class="notice">

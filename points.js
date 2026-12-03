@@ -44,12 +44,12 @@
       <div class="stat">
         <div class="label">Available points</div>
         <div class="num" id="nghPointsBalance">0</div>
-        <div class="smalltext">cash community points. Fully monetary or withdrawal value.</div>
+        <div class="smalltext"> cash community points. Fully monetary or withdrawal value.</div>
       </div>
 
       <div class="notice">
-        Submit requests to add or deduct non-cash points. The NGH owner reviews every request.
-        Do not upload payment receipts, QR codes, bank details or financial information.
+        Submit requests to add or deduct cash points. The NGH owner reviews every request.
+        upload payment receipts, QR codes, bank details or financial information.
       </div>
 
       <h3>Submit a points request</h3>
@@ -57,8 +57,8 @@
         <div class="field">
           <label for="nghPointType">Request type</label>
           <select id="nghPointType" required>
-            <option value="add">Add points request</option>
-            <option value="deduct">Deduct points request</option>
+            <option value="add">deposit request</option>
+            <option value="deduct">withdrawal request</option>
           </select>
         </div>
         <div class="field">

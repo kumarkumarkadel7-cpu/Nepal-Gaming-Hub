@@ -119,7 +119,7 @@
 "use strict";
 const cfg = window.NGH_SUPABASE_CONFIG || {};
 const configured = Boolean(cfg.url && cfg.publishableKey && window.supabase);
-const db = configured ? window.supabase.createClient(cfg.url, cfg.publishableKey) : null;
+const db = configured ? window.supabase.createClient(cfg.url, cfg.publishableKey) : null;window.nghDb = db;
 const $ = id => document.getElementById(id);
 let tournaments = [], registrations = [], currentUser = null, isAdmin = false, selectedMode = "All";
 
@@ -327,5 +327,6 @@ async function init() {
 init().catch(err => { console.error(err); toast("Could not start NGH. Refresh the page."); });
 })();
 </script>
+<script src="./match-room.js"></script>
 </body>
 </html>
